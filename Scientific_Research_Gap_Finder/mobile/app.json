@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "GapPulse AI",
+    "slug": "gappulse-mobile",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#06090f"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#06090f"
+      }
+    }
+  }
+}

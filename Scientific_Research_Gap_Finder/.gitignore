@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.env
+
+# Node / Web / Mobile
+node_modules/
+.expo/
+.expo-shared/
+dist-ssr/
+*.local
+npm-debug.log*
+
+# Runtime storage & SQLite DB
+data/uploads/*
+data/chroma/*
+data/reports/*
+data/*.db
+data/*.db-wal
+data/*.db-shm
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+!data/reports/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

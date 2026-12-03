@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scientific Research Gap Finder</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">RG</div>
+      <div>
+        <b>Scientific Research Gap Finder</b>
+        <small>Evidence-led RAG literature intelligence</small>
+      </div>
+    </div>
+    <span id="status" class="pill">Connecting…</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <label>RETRIEVAL-AUGMENTED LITERATURE ANALYSIS</label>
+      <h1>Find what the literature<br /><i>hasn&apos;t answered yet.</i></h1>
+      <p>Upload academic PDFs or load curated demo papers, compare methodologies and limitations across the corpus, and generate evidence-backed candidate research gaps.</p>
+    </section>
+
+    <section class="panel">
+      <div class="heading">
+        <h2><em>01</em> Build your literature corpus</h2>
+        <button id="demoBtn" class="btn-secondary" type="button">✦ Load 4 Demo Papers</button>
+      </div>
+      <label class="drop" for="pdfInput">
+        <strong>＋ Upload research papers</strong>
+        <span>Drop or choose text/scanned PDFs (Max 50 MB each)</span>
+        <input id="pdfInput" type="file" accept=".pdf,application/pdf" multiple />
+      </label>
+      <div id="uploadMessage" class="msg"></div>
+      <div id="paperList"></div>
+    </section>
+
+    <section class="panel">
+      <div class="heading"><h2><em>02</em> Define your research direction</h2></div>
+      <label class="field" for="topic">Research topic or question</label>
+      <textarea id="topic" rows="3" placeholder="Example: Explainable federated learning for early medical screening under domain shift"></textarea>
+      <div class="actions">
+        <label>Evidence passages
+          <select id="topK">
+            <option>8</option>
+            <option selected>14</option>
+            <option>20</option>
+            <option>30</option>
+          </select>
+        </label>
+        <button id="analyzeBtn" class="btn-primary">Find research gaps →</button>
+      </div>
+      <div id="analysisMessage" class="msg"></div>
+    </section>
+
+    <section id="results" class="hidden"></section>
+    <footer>Scientific Research Gap Finder · Candidate gaps require independent novelty verification.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
